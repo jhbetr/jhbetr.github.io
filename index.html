@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Proceed?</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+        font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    body {
+        margin: 0;
+        height: 100vh;
+        background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(12px);
+        padding: 50px 60px;
+        border-radius: 24px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        text-align: center;
+        color: white;
+        max-width: 420px;
+        width: 90%;
+    }
+
+    .title {
+        font-size: 1.6rem;
+        margin-bottom: 30px;
+        letter-spacing: 0.3px;
+    }
+
+    button {
+        padding: 16px 34px;
+        border: none;
+        border-radius: 999px;
+        background: linear-gradient(135deg, #00c6ff, #0072ff);
+        color: white;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: all 0.25s ease;
+        box-shadow: 0 8px 20px rgba(0, 114, 255, 0.5);
+    }
+
+    button:hover {
+        transform: translateY(-3px) scale(1.04);
+        box-shadow: 0 12px 28px rgba(0, 114, 255, 0.7);
+    }
+
+    button:active {
+        transform: scale(0.97);
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <div class="title">
+        Are you really sure you want to proceed?
+    </div>
+
+    <button onclick="goToSite()">
+        Proceed
+    </button>
+</div>
+
+<script>
+    function goToSite() {
+        window.location.href = "https://jhbetr.github.io/emagyllearsos/"; // change this to your site
+    }
+</script>
+
+</body>
+</html>
